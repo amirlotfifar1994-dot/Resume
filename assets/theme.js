@@ -69,7 +69,7 @@
     /* section navigator (pages with several h2 sections) */
     var secs = [].slice.call(doc.querySelectorAll("main section")).filter(function (s) { return s.querySelector("h2"); });
     var links = [];
-    if (topbar && secs.length >= 4) {
+    if (topbar && (secs.length >= 4 || (secs.length >= 3 && doc.body.classList.contains("pro")))) {
       var ids = ["experience", "services", "skills", "product-projects", "neuroverse", "content-books", "learning-apps", "website-projects", "dashboards", "design-portfolio"];
       var useMap = secs.length === ids.length;
       var sub = doc.createElement("div"); sub.className = "subnav";
