@@ -86,3 +86,6 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 @media print{.quick-find,.site-jump{display:none!important}}
 @media(prefers-reduced-motion:reduce){.qf-list a{transition:none}}
 @media(max-width:520px){.qf-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.qf-list a{padding:10px 11px;font-size:13px}.qf-list a span{font-size:11px}.quick-find{padding:14px}}
+
+.service-card .proof{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:var(--blue);text-decoration:none}
+.service-card .proof:hover{text-decoration:underline;text-underline-offset:3px}
