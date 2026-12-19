@@ -95,3 +95,12 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 .pro .service-card{display:flex;flex-direction:column}
 .pro .service-card .proof{margin-top:auto;padding-top:12px;align-self:flex-start}
 .pro .timeline>.card.item:last-child:nth-child(even){grid-column:1/-1}
+
+/* Video work */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.video-card{padding:16px;min-width:0}
+.video-card video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#0d1b2a;object-fit:contain}
+.video-card h3{margin:14px 0 4px}
+.video-card .lead{margin:8px 0 0;font-size:14px;line-height:1.9}
+@media(max-width:720px){.video-grid{grid-template-columns:1fr}}
+@media print{.video-card video{display:none}}
