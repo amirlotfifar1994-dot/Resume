@@ -85,3 +85,4 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 .pro .site-card,.pro .service-card,.pro .dash-item,.pro #contact,.pro #design-portfolio,.pro #dashboards{scroll-margin-top:130px}
 @media print{.quick-find,.site-jump{display:none!important}}
 @media(prefers-reduced-motion:reduce){.qf-list a{transition:none}}
+@media(max-width:520px){.qf-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.qf-list a{padding:10px 11px;font-size:13px}.qf-list a span{font-size:11px}.quick-find{padding:14px}}
