@@ -70,3 +70,18 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 :root[data-theme=dark] .pro.resume-paged .nv-hero .pill,:root[data-theme=dark] .pro.resume-paged .nv-hero details.more .pill{background:#1a3046;border-color:#40556a;color:#deebf5}
 @media(max-width:720px){.pro.resume-paged .nv-hero{padding:18px;gap:20px}.pro.resume-paged .nv-hero .nv-info h3{font-size:21px}}
 @media print{.pro.resume-paged .nv-hero{background:#fff!important;color:#111!important}.pro.resume-paged .nv-hero .nv-info h3,.pro.resume-paged .nv-hero .nv-info p,.pro.resume-paged .nv-hero .list{color:#111!important}}
+
+/* Quick find, site jump chips, wide last service card */
+.quick-find{width:100%;margin:6px 0 4px;padding:16px 18px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.quick-find h2{font-size:13px;line-height:1.6;margin:0 0 12px;color:var(--muted);font-weight:800;letter-spacing:.02em}
+.qf-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:9px}
+.qf-list a{display:flex;flex-direction:column;gap:1px;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--text);text-decoration:none;font-size:14px;font-weight:800;line-height:1.7;transition:border-color .15s,transform .15s}
+.qf-list a span{font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.7}
+.qf-list a:hover{border-color:var(--gold);transform:translateY(-1px)}
+.qf-list a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.site-jump{margin:14px 0 0}
+.site-jump .pill{text-decoration:none}
+.pro .service-card.wide{grid-column:1/-1}
+.pro .site-card,.pro .service-card,.pro .dash-item,.pro #contact,.pro #design-portfolio,.pro #dashboards{scroll-margin-top:130px}
+@media print{.quick-find,.site-jump{display:none!important}}
+@media(prefers-reduced-motion:reduce){.qf-list a{transition:none}}
