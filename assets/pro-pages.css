@@ -122,8 +122,10 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 .video-card.portrait .meta{align-self:stretch}
 }
 @media(min-width:721px){
-.pro .grid.dashes>.dash-item:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:26px;row-gap:10px;align-content:center;align-items:start}
-.pro .grid.dashes>.dash-item:last-child:nth-child(odd)>.site-preview{grid-column:1;grid-row:1/span 6}
+.pro .grid.dashes>.dash-item:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:26px;row-gap:10px;grid-template-rows:1fr auto auto auto 1fr;row-gap:10px;align-items:start}
+.pro .grid.dashes>.dash-item:last-child:nth-child(odd)>.site-preview{grid-column:1;grid-row:1/-1}
 .pro .grid.dashes>.dash-item:last-child:nth-child(odd)>:not(.site-preview){grid-column:2;margin:0}
-.pro .grid.dashes>.dash-item:last-child:nth-child(odd)>h3{align-self:end}
+.pro .grid.dashes>.dash-item:last-child:nth-child(odd)>h3{grid-row:2}
+.pro .grid.dashes>.dash-item:last-child:nth-child(odd)>p{grid-row:3}
+.pro .grid.dashes>.dash-item:last-child:nth-child(odd)>.pillbox{grid-row:4}
 }
