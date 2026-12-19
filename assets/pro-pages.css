@@ -114,3 +114,10 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 .film-link img{display:block;width:100%;height:100%;object-fit:cover}
 .film-open{position:absolute;inset-inline-end:10px;inset-block-end:10px;padding:6px 12px;border-radius:999px;background:var(--gold);color:#171b23;font-size:12px;font-weight:800}
 .film-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(min-width:1001px){
+.video-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.video-card.portrait{grid-column:1;grid-row:1/span 2;display:flex;flex-direction:column;align-items:stretch;padding:14px 14px 18px}
+.video-card.portrait video{width:auto;height:min(470px,100%);aspect-ratio:9/16;align-self:center;margin:0 auto 12px}
+.video-card.portrait h3{margin:0 0 6px;font-size:1em;align-self:stretch}
+.video-card.portrait .meta{align-self:stretch}
+}
