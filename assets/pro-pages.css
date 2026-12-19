@@ -104,4 +104,8 @@ html[data-theme=dark] .resume-paged .card{box-shadow:none}
 .video-card .lead{margin:8px 0 0;font-size:14px;line-height:1.9}
 @media(max-width:720px){.video-grid{grid-template-columns:1fr}}
 @media print{.video-card video{display:none}}
-.video-card.portrait video{aspect-ratio:9/16;width:auto;max-width:100%;max-height:520px;margin:0 auto}
+.video-card.portrait{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);column-gap:26px;align-content:start;align-items:start}
+.video-card.portrait video{grid-column:1;grid-row:1/span 3;aspect-ratio:9/16;width:100%;max-height:500px}
+.video-card.portrait h3,.video-card.portrait .meta,.video-card.portrait .lead{grid-column:2}
+.video-card.portrait h3{margin-top:6px}
+@media(max-width:720px){.video-card.portrait{display:block}.video-card.portrait video{max-width:300px;margin:0 auto}}
